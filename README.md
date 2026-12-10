@@ -1,2 +1,2 @@
 ## PYTHON 
-#### Daily Lessons to Learn Python as a whole from scratch using jupyter
+#### Lessons-Wise Python to learn as a whole from scratch using jupyter
